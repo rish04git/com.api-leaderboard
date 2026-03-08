@@ -21,7 +21,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <ProjectReference Include="..\TodoApi\TodoApi.csproj" />
+    <ProjectReference Include="..\TodoApi\com.leaderboard.csproj" />
   </ItemGroup>
 
 </Project>

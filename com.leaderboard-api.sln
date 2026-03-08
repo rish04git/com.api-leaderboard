@@ -3,9 +3,9 @@ Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.0.31903.59
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodoApi", "TodoApi\TodoApi.csproj", "{3FA6E566-DD94-4225-8AF8-C1DE2097E38C}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "com.leaderboard", "TodoApi\com.leaderboard.csproj", "{3FA6E566-DD94-4225-8AF8-C1DE2097E38C}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TodoApi.Tests", "TodoApi.Tests\TodoApi.Tests.csproj", "{1F9E1C08-4A7E-49D6-82C8-C55D9AE0B6A1}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "com.leaderboard.Tests", "TodoApi.Tests\com.leaderboard.Tests.csproj", "{1F9E1C08-4A7E-49D6-82C8-C55D9AE0B6A1}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -24,5 +24,8 @@ Global
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {CBC455A0-7E12-4860-BD19-2528791931FC}
 	EndGlobalSection
 EndGlobal
